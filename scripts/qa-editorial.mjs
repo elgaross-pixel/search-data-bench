@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+const entries = JSON.parse(await readFile('src/data/editorial-release.json', 'utf8'));
+const registry = await readFile('evidence/commercial/affiliate-links.md', 'utf8');
+const research = await readFile('dist/research/index.html', 'utf8');
+const sitemap = await readFile('dist/sitemap-0.xml', 'utf8');
+const seen = new Set();
+const dates = new Map();
+const counts = new Map();
+const day = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone:'Asia/Tashkent', year:'numeric', month:'2-digit', day:'2-digit' }).format(new Date(iso));
+for (const row of entries) {
+  assert.match(row.slug, /^[a-z0-9-]+$/);
+  assert.ok(!seen.has(row.slug)); seen.add(row.slug);
+  assert.ok(row.title && row.description && row.html.startsWith('<p>'));
+  assert.ok(registry.includes(`| ${row.provider} | VERIFIED`) && registry.split('\n').some(line => line.startsWith(`| ${row.provider} | VERIFIED`) && line.includes(`| ${row.affiliateUrl} |`)));
+  assert.ok(Number.isFinite(Date.parse(row.publishAt)));
+  dates.set(day(row.publishAt), (dates.get(day(row.publishAt)) ?? 0) + 1);
+  const route = `/guides/${row.slug}/`;
+  const html = await readFile(`dist${route}index.html`, 'utf8').catch(e => { if (e.code === 'ENOENT') return null; throw e; });
+  assert.equal(Boolean(html), Boolean(row.publishedAt), route);
+  assert.equal(research.includes(`href="${route}"`), Boolean(row.publishedAt), route);
+  assert.equal(sitemap.includes(`<loc>https://searchdatabench.com${route}</loc>`), Boolean(row.publishedAt), route);
+  if (!row.publishedAt) continue;
+  assert.ok(Date.parse(row.publishedAt) >= Date.parse(row.publishAt));
+  counts.set(day(row.publishedAt), (counts.get(day(row.publishedAt)) ?? 0) + 1);
+  assert.match(html, /<h1\b/);
+  assert.ok(html.includes('may earn a commission'));
+  const tracked = [...html.matchAll(/<a\b[^>]*data-track-event="affiliate-guide-[^"]+"[^>]*>/g)];
+  assert.equal(tracked.length, 1);
+  assert.ok(tracked[0][0].includes(`href="${row.affiliateUrl.replaceAll('&', '&amp;')}"`));
+  assert.ok(tracked[0][0].includes('rel="sponsored noopener"'));
+}
+assert.equal(entries.length, 12);
+assert.equal(dates.size, 6);
+assert.ok([...dates.values()].every(n => n === 2));
+assert.ok([...counts.values()].every(n => n <= 2));
+console.log(`Editorial QA PASS: ${entries.filter(e => e.publishedAt).length} published; six pairs scheduled; visibility and affiliate placement checked.`);

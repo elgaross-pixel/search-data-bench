@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../core/BaseLayout.astro';
+import TrackedLink from '../../core/TrackedLink.astro';
+import releases from '../../data/editorial-release.json';
+
+export function getStaticPaths() {
+  return releases.filter(({ publishedAt }) => publishedAt).map((article) => ({
+    params: { article: article.slug },
+    props: { article },
+  }));
+}
+const { article } = Astro.props;
+const date = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'Asia/Tashkent' }).format(new Date(article.publishedAt!));
+---
+<BaseLayout title={article.title + ' — Search Data Bench'} description={article.description}>
+  <article class="prose">
+    <p class="eyebrow">Methods guide · <time datetime={article.publishedAt!}>{date}</time></p>
+    <h1>{article.title}</h1>
+    <p class="lede">{article.description}</p>
+    <div set:html={article.html} />
+    <p>Search Data Bench may earn a commission if you buy through the link below. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+    <p><TrackedLink href={article.affiliateUrl} label={`Explore ${article.provider}`} affiliate={true} eventId={`affiliate-guide-${article.slug}`} /></p>
+    <p><a href="/research/">More Search Data Bench research</a></p>
+  </article>
+</BaseLayout>

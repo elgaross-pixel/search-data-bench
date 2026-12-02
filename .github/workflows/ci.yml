@@ -31,4 +31,5 @@ jobs:
       - run: npm run build
       - run: npm run qa
       - run: npm run qa:production
+      - run: node scripts/qa-editorial.mjs
       - run: npm run journal:check
