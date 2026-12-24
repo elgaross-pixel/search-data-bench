@@ -180,5 +180,160 @@
         "/reviews/dataforseo/"
       ]
     }
+  },
+  {
+    "slug": "brave-search-api",
+    "title": "Brave Search API: Independent Web Search vs Google SERP Data",
+    "description": "Understand the Brave Search API, independent search index and web result retrieval, and when a Google SERP data API is a different requirement.",
+    "html": "<p>The Brave Search API provides programmatic access to Brave's own search index. Use it when your application needs web discovery or retrieval from that index. It is not a way to reproduce Google's search ranking for a particular keyword.</p><h2>What the API provides</h2><p>Brave's <a href=\"https://api-dashboard.search.brave.com/documentation\" rel=\"noopener\">developer documentation</a> describes web, news, image and video search, along with separate context and answer services. Its <a href=\"https://api-dashboard.search.brave.com/documentation/services/web-search\" rel=\"noopener\">Web Search guide</a> describes structured web results. Check plan access, usage limits and applicable data-use terms before selecting an endpoint.</p><h2>Choose the correct data source</h2><table><thead><tr><th>Requirement</th><th>Candidate</th></tr></thead><tbody><tr><td>Discover web pages for a retrieval application</td><td>Brave Web Search</td></tr><tr><td>Measure organic Google positions for a fixed market</td><td>Google-specific SERP API</td></tr><tr><td>Measure your site's actual Google search clicks</td><td>Google Search Console, subject to its reporting limits</td></tr></tbody></table><h2>Design a small evaluation</h2><p>Freeze 20 representative queries. Record the returned URLs, titles, snippets, timestamp, localization settings, errors and charge. Judge retrieval relevance against the application's task; do not interpret different rankings from Brave and Google as evidence that either is wrong. Different indexes and ranking systems can legitimately return different results.</p><p>If 18 of 20 hypothetical calls produce usable output and the charge is $0.20, the cost per usable query is about $0.0111. This is arithmetic, not Brave pricing or a measured result. Confirm the actual bill and usage rights with the provider.</p><h2>When you still need Google-specific data</h2><p>DataForSEO documents Google Organic SERP endpoints in its <a href=\"https://docs.dataforseo.com/v3/serp/google/organic/overview/\" rel=\"noopener\">organic SERP reference</a>. It is a separate candidate for Google ranking research. The referral below is for DataForSEO, not Brave. We have not run a matched Brave-versus-DataForSEO benchmark. See our <a href=\"/guides/best-serp-apis/\">SERP API shortlist</a>.</p>",
+    "provider": "DataForSEO",
+    "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
+    "publishAt": "2026-12-27T01:00:00Z",
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "brave search api",
+      "volume": 8100,
+      "cpc": 4.78,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": 31,
+      "sourceGroup": "api_benchmark",
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "DataForSEO",
+      "commercial": "DataForSEO referral only for a complementary Google SERP workload; Brave has no claimed affiliate relationship.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Provider-specific web-search integration and independent-index distinction, not generic AI search API selection or Google-specific SERP collection.",
+      "checkedRoutes": [
+        "/guides/best-serp-apis/",
+        "/guides/best-ai-search-apis/",
+        "/guides/dataforseo-serp-api/"
+      ]
+    }
+  },
+  {
+    "slug": "serp-scraping-api",
+    "title": "SERP Scraping API: Managed Extraction or Your Own Parser?",
+    "description": "Choose a SERP scraping API architecture, compare structured results with raw HTML, and account for extraction failures and maintenance.",
+    "html": "<p>A SERP scraping API is a service that obtains search-result pages and returns structured records, raw HTML or both. The main choice is whether to outsource extraction, maintain your own parser, or retain both representations for auditability.</p><h2>Three output strategies</h2><table><thead><tr><th>Strategy</th><th>Trade-off</th></tr></thead><tbody><tr><td>Structured response</td><td>Less parsing work, but limited to the provider's schema</td></tr><tr><td>Raw HTML</td><td>Greater control over interpretation, with ongoing parser maintenance</td></tr><tr><td>Both where supported</td><td>Better debugging evidence, potentially higher storage and request cost</td></tr></tbody></table><p>DataForSEO's <a href=\"https://docs.dataforseo.com/v3/serp/google/organic/overview/\" rel=\"noopener\">Google Organic SERP documentation</a> distinguishes regular, advanced and HTML output and Standard versus Live delivery methods. Confirm which options your chosen endpoint supports and how they are billed. Review applicable website and provider terms; do not assume all collected content can be redistributed.</p><h2>Estimate maintenance and usable output</h2><p>Compare the full cost of requests, parsing, schema migration, monitoring, storage and manual review. In a hypothetical monthly workload of 5,000 results, a $50 API bill plus two hours of $40 analyst time totals $130 before other overhead. A self-maintained approach must be compared against that total, not simply the API bill.</p><h2>Acceptance criteria</h2><ol><li>Preserve the query, locale, device and capture time.</li><li>Specify which result types and fields must be returned.</li><li>Distinguish HTTP failures, task failures and missing result elements.</li><li>Retain a sample of raw evidence where permitted and detect schema changes.</li><li>Measure cost per usable response and report failed requests separately.</li></ol><p>Our December 18 DataForSEO live workload retained 244 organic rows from 28 completed queries out of 30 attempted. It was not a comparison of managed extraction with a self-built scraper. See our <a href=\"/reviews/dataforseo/\">test record</a> and <a href=\"/guides/serp-parser-fixture-tests/\">parser fixture testing guide</a>.</p>",
+    "provider": "DataForSEO",
+    "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
+    "publishAt": "2026-12-27T01:00:00Z",
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "serp scraping api",
+      "volume": 110,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null,
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "editorial assessment",
+      "commercial": "DataForSEO affiliate referral for buyers considering managed extraction and HTML access.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Build-versus-buy architecture and output-contract decision, not vendor-specific first request, pricing comparison or parser test implementation.",
+      "checkedRoutes": [
+        "/guides/best-serp-apis/",
+        "/guides/dataforseo-serp-api/",
+        "/guides/serp-parser-fixture-tests/",
+        "/guides/serp-api-pricing/"
+      ]
+    }
+  },
+  {
+    "slug": "llm-mentions",
+    "title": "LLM Mentions: Measure Brand Visibility with an Explicit Sampling Plan",
+    "description": "Track LLM mentions by brand alias, prompt set, model, market and timestamp without confusing mentions with citations or traffic.",
+    "html": "<p>LLM mentions are occurrences of an entity or brand in AI-generated responses. A monitoring program should define what qualifies as a mention, which prompts are sampled and which response population forms the denominator.</p><h2>Define the entity and sample</h2><p>Maintain the canonical brand, approved aliases, ambiguous names, competitors and exclusion rules. Freeze a representative list of prompts spanning product discovery, alternatives, comparisons and factual questions. Record the platform, model if known, market, language, timestamp and response status.</p><h2>Choose a measurement method</h2><p>DataForSEO documents an <a href=\"https://docs.dataforseo.com/v3/ai_optimization/llm_mentions/overview/\" rel=\"noopener\">LLM Mentions API</a> for brand and website mention research and a separate <a href=\"https://docs.dataforseo.com/v3/ai_optimization/llm_responses/overview/\" rel=\"noopener\">LLM Responses API</a> for specified inputs. The populations and metric definitions may differ. Do not combine provider aggregates with your own prompt-level response counts unless their definitions match.</p><h2>Report numerator and denominator</h2><p>Suppose 100 prompts are attempted and 90 produce valid responses. If 18 valid responses mention a brand, prompt-level mention rate is 20% of valid responses, with 90% completion. Report both rates; do not count the ten failed tasks as negative mentions without qualification. Deduplicate repeated mentions inside a response when measuring response-level prevalence.</p><p>Record cited links separately from mentions. A brand can appear without a citation and a linked source can appear without an explicit brand mention. Neither proves visits or commercial conversions.</p><h2>Quality checks and reporting</h2><p>Manually review ambiguous entity matches, preserve a small labeled sample, compare repeated observations using consistent settings and explain missing records. A change in model, prompt mix or sampling method should start a distinct series or be disclosed as a break. This guide specifies a proposed measurement process, not a new observed LLM visibility dataset. See <a href=\"/guides/ai-mentions-vs-citations/\">mentions versus citations</a> and <a href=\"/guides/best-ai-visibility-apis/\">AI visibility API candidates</a>.</p>",
+    "provider": "DataForSEO",
+    "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
+    "publishAt": "2026-12-28T01:00:00Z",
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "llm mentions",
+      "volume": 30,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null,
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "editorial assessment",
+      "commercial": "DataForSEO affiliate referral for teams evaluating documented LLM Mentions API and response data.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Operational brand-monitoring measurement plan with denominator and entity matching, distinct from the conceptual mentions-versus-citations article and vendor shortlists.",
+      "checkedRoutes": [
+        "/guides/ai-mentions-vs-citations/",
+        "/guides/best-ai-visibility-apis/",
+        "/guides/best-ai-search-apis/"
+      ]
+    }
+  },
+  {
+    "slug": "bing-webmaster-tools",
+    "title": "Bing Webmaster Tools: Search Performance and Index Data for SEO",
+    "description": "Use Bing Webmaster Tools to verify site performance, discover indexing issues and separate first-party Bing metrics from third-party search observations.",
+    "html": "<p>Bing Webmaster Tools helps verified site owners examine their site's visibility and indexing in Bing. It is a first-party diagnostic source for your own property rather than a general-purpose competitive search database.</p><h2>Start with verification and performance</h2><p>Bing's <a href=\"https://www.bing.com/webmasters/help/refreshed-webmaster-tools-7c7d2533\" rel=\"noopener\">Webmaster Tools overview</a> describes manual verification and importing verified Google Search Console properties. After verification, use <a href=\"https://www.bing.com/webmasters/help/search-performance-c680da36\" rel=\"noopener\">Search Performance</a> to review reported clicks and impressions by page and keyword. Record the date range and selected source types before comparing periods.</p><h2>Inspect pages before changing content</h2><p>Use URL inspection and Site Explorer to investigate crawl or index problems. Review sitemap membership, HTTP status and directives on affected pages. Bing's <a href=\"https://www.bing.com/webmasters/help/URL-Submission-62f2860b\" rel=\"noopener\">URL Submission help</a> explains ways to notify Bing of changes. Submission is not a guarantee of indexing.</p><h2>Build a reproducible reporting table</h2><p>Retain property, period, source type, page or query dimension, clicks, impressions and metric definition. A synthetic page with 12 clicks and 600 impressions has a 2% reported CTR for that slice. Do not combine Bing and Google impressions as unique users or infer a market's full search volume from one site's impressions.</p><h2>When you need external search data</h2><p>First-party tools cannot replace independent keyword and competitor research for every website. A third-party provider such as DataForSEO may complement this workflow when you need market-level estimates or search-result observations. Those are different measurements. The referral below is for DataForSEO; there is no claimed commercial relationship with Bing.</p><p>See our <a href=\"/guides/rank-tracker-vs-search-console/\">first-party versus rank tracking guide</a>. This is a documented workflow, not a new account test or claim of access to Bing metrics.</p>",
+    "provider": "DataForSEO",
+    "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
+    "publishAt": "2026-12-28T01:00:00Z",
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "bing webmaster tools",
+      "volume": 22200,
+      "cpc": 38.36,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 44,
+      "sourceGroup": "api_benchmark",
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "DataForSEO",
+      "commercial": "Complementary DataForSEO referral for external market data only, not monetization of Bing's own tool.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Bing-specific first-party site data and diagnostic workflow, not Google Search Console rank interpretation or third-party API coverage.",
+      "checkedRoutes": [
+        "/guides/rank-tracker-vs-search-console/",
+        "/guides/rank-tracking-coverage/",
+        "/guides/best-seo-data-apis/"
+      ]
+    }
+  },
+  {
+    "slug": "google-ai-mode-in-search",
+    "title": "Google's AI Mode in Search: How to Measure Links and Visibility",
+    "description": "Understand AI Mode in Google Search and design a controlled observation of responses, linked sources and coverage separate from conventional rankings.",
+    "html": "<p>Google's AI Mode in Search provides AI-generated responses and links to web sources. Google describes query fan-out, where a question may be divided into subtopics and searched across multiple sources. The resulting response is not the same measurement as a conventional ordered organic results list.</p><h2>What to measure</h2><p>Google's <a href=\"https://support.google.com/websearch/answer/16011537?co=GENIE.Platform%3DDesktop&amp;hl=en\" rel=\"noopener\">AI Mode help</a> describes follow-up questions and links. For research, define the initial query and whether follow-ups are included. Record the country, language, device, timestamp, response availability and each linked URL. Separate textual mentions from clickable sources.</p><h2>Collect observations with a documented method</h2><p>DataForSEO documents <a href=\"https://docs.dataforseo.com/v3/serp/google/ai_mode/overview/\" rel=\"noopener\">Google AI Mode SERP Advanced and HTML endpoints</a>. Check current endpoint availability and billing for the intended market. Preserve raw response evidence where permitted and retain the provider's task status. Do not silently substitute an AI Overview from ordinary results for an AI Mode response.</p><h2>Report coverage rather than conventional rank</h2><p>For example, if 40 of 50 hypothetical queries yield valid AI Mode observations and eight contain a link to a target domain, valid-response link incidence is 20% and observation coverage is 80%. Report the denominator and the ten missing observations. This is an illustrative calculation, not a live test.</p><h2>Compare only comparable observations</h2><p>Keep query wording, market and capture method consistent. Repeat the fixed sample over time, review redirects and duplicate links, and label changes to the response interface. Link appearance does not establish traffic or conversion, and absence in a sample does not prove exclusion from all AI responses. Use first-party performance data for actual site traffic.</p><p>We have not run a new AI Mode workload for this guide. Read <a href=\"/guides/best-ai-search-apis/\">AI search API candidates</a> and <a href=\"/guides/ai-mentions-vs-citations/\">mentions versus citations</a> for related definitions.</p>",
+    "provider": "DataForSEO",
+    "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
+    "publishAt": "2026-12-29T01:00:00Z",
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "google's ai mode in search",
+      "volume": 4400,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 54,
+      "sourceGroup": "api_benchmark",
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "DataForSEO",
+      "commercial": "DataForSEO affiliate referral for teams evaluating its documented AI Mode SERP endpoint.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Specific Google Search AI Mode feature and response-observation method, not general AI visibility tooling or cross-platform brand mention monitoring.",
+      "checkedRoutes": [
+        "/guides/best-ai-search-apis/",
+        "/guides/best-ai-visibility-apis/",
+        "/guides/ai-mentions-vs-citations/",
+        "/guides/llm-mentions/"
+      ]
+    }
   }
 ]

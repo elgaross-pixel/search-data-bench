@@ -754,6 +754,35 @@
       "cpc": null,
       "adsCompetition": null,
       "organicDifficulty": null
+    },
+    {
+      "keyword": "brave search api",
+      "volume": 8100,
+      "cpc": 4.78,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": 31,
+      "sourceGroup": "api_benchmark"
+    },
+    {
+      "keyword": "bing webmaster tools",
+      "volume": 22200,
+      "cpc": 38.36,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 44,
+      "sourceGroup": "api_benchmark"
+    },
+    {
+      "keyword": "google's ai mode in search",
+      "volume": 4400,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": 54,
+      "sourceGroup": "api_benchmark"
     }
-  ]
+  ],
+  "additionalSource": {
+    "path": "elgaross-pixel/athena-analytics:reports/dataforseo/editorial-keywords-2026-12-02.json",
+    "date": "2026-12-02",
+    "note": "Appended exact keyword-idea rows with sourceGroup, not inferred from related phrases."
+  }
 }
