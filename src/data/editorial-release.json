@@ -120,23 +120,65 @@
     "html": "<p>A brand can appear in an AI answer without its website being cited. It can also be cited as a source without being named in the visible answer. Reporting both as “visibility” hides different outcomes.</p>\n<p>Start with two answer-level fields: brand mentioned and owned domain cited. Define brand aliases, the domains you count as owned, and whether a subdomain qualifies before measuring. A link to an independent article about your brand is a third category, not a first-party citation.</p>\n<p><a href=\"https://docs.dataforseo.com/v3/ai_optimization/llm_mentions/overview/\" rel=\"noopener\">DataForSEO’s LLM Mentions API documentation</a> describes available mention and source data. Check the actual endpoint’s coverage and definitions before mapping its measures to your own. Do not treat a provider’s search-volume metric as the number of people who read your brand in an answer.</p>\n<p>For example, with eight eligible observations, three brand mentions and two first-party citations, report 3/8 and 2/8 as separate rates. Suppose one prompt failed entirely; report it beside the denominator rather than assuming the brand was absent. Freeze the prompt wording and collection conditions before comparing periods. The resulting rates describe the observed sample, not the entire behavior of an AI assistant.</p>\n<h2>AI visibility tracking: what to measure first</h2><p>Before comparing tools, freeze the prompt set, market, collection window, brand aliases and owned domains. Calculate the mention rate and citation rate independently. Report failed or ineligible observations explicitly, and do not treat either rate as a traffic or conversion estimate.</p>"
   },
   {
-    "slug": "serp-api-location-codes",
-    "title": "SERP API Location Codes: Validate Market and Language Before Collection",
-    "description": "Build a repeatable location-code mapping for Google SERP API requests and avoid mixing search markets.",
-    "html": "<p>A SERP request can be technically successful while targeting the wrong market. Resolve a human-readable location to a provider identifier before running a bulk job, and retain the mapping with the results.</p><h2>Choose location and language independently</h2><p>DataForSEO documents a <a href=\"https://docs.dataforseo.com/v3/serp/google/locations/\" rel=\"noopener\">Google location list</a> with location identifiers and country codes. Its SERP endpoints also document language settings. A location code does not identify the query language or device. Confirm supported parameters for the particular endpoint before collecting data.</p><h2>Store the mapping and the request</h2><p>Maintain the requested location name, provider location identifier, country, language, device, endpoint, mapping version and capture time. Keep the original request and returned configuration so a future analyst can reconstruct the observation. When a region changes, create a new measurement series rather than rewriting past requests.</p><h2>Test ambiguous locations before scaling</h2><p>For example, a synthetic project asks for London in the United Kingdom and London in Ontario. The label alone is ambiguous. Reject ambiguous mappings until the country and region are confirmed. Verify that the returned task configuration matches the intended market before accepting results. Treat a missing mapping as a validation error, not an instruction to use the default market.</p><p>These are integration acceptance criteria, not results of a new live test. See our <a href=\"/guides/reproducible-serp-snapshot/\">repeatable SERP snapshot guide</a> and <a href=\"/reviews/dataforseo/\">DataForSEO review</a>.</p>",
+    "slug": "dataforseo-serp-api",
+    "title": "DataForSEO SERP API: First Google Organic Request and Response Checks",
+    "description": "Implement a first DataForSEO SERP API request, choose location and device, and validate organic result rows, errors and cost.",
+    "html": "<p>Use the DataForSEO SERP API when you need structured Google search results for an explicit search configuration. This guide covers the first Live Advanced request and the checks required before a larger collection job.</p><h2>Choose the endpoint and configuration</h2><p>The official <a href=\"https://docs.dataforseo.com/v3/serp/google/organic/live/advanced/\" rel=\"noopener\">Google Organic Live Advanced reference</a> documents the POST endpoint and its request and result fields. Select a supported location identifier, language and device; retain those values alongside the query. For asynchronous workloads, review the <a href=\"https://docs.dataforseo.com/v3/serp/google/overview/\" rel=\"noopener\">Standard and Live methods</a> before choosing a collection architecture.</p><h2>Example request</h2><p>The following JSON is an illustrative request body, not a new executed task. Use the credentials issued to your own account, stored outside source code, and check the cost before running it.</p><pre><code>POST /v3/serp/google/organic/live/advanced\n[\n  {\n    \"keyword\": \"example keyword\",\n    \"location_code\": 2840,\n    \"language_code\": \"en\",\n    \"device\": \"desktop\",\n    \"depth\": 10\n  }\n]</code></pre><h2>Validate the response rather than counting requests</h2><ol><li>Check the HTTP response and the provider's task status separately.</li><li>Record the returned task configuration, timestamp and cost.</li><li>Keep organic result rows distinct from ads and other result types; store both rank fields where returned.</li><li>Record failed or partial tasks explicitly. Do not invent missing URLs or treat an error as an empty successful result.</li></ol><p>Our December 18 editorial workload requested depth 10 for 30 US English desktop queries: 28 completed, producing 244 retained organic rows at a reported $0.056 SERP-only charge. Two tasks returned status 40101 and were not retried. This historical sample establishes neither present-day pricing nor comparative accuracy.</p><h2>Before production</h2><p>Set a spending limit and a maximum number of retries. Keep a task ledger to prevent duplicate billing during recovery. Compare a small sample against an independent reference capture and calculate cost per usable result, not just cost per attempted request.</p><p>For the wider test record, see the <a href=\"/reviews/dataforseo/\">DataForSEO review</a>; for competing vendors, see <a href=\"/guides/best-serp-apis/\">best SERP APIs</a>.</p>",
     "provider": "DataForSEO",
     "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
     "publishAt": "2026-12-25T01:00:00Z",
-    "publishedAt": null
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "dataforseo serp api",
+      "volume": 50,
+      "cpc": 27.18,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null,
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "editorial assessment",
+      "commercial": "DataForSEO affiliate referral for developers choosing or implementing the paid endpoint; no conversion forecast.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Vendor-specific implementation and response validation, not a multi-provider buyer shortlist, cost comparison, reproducibility method or general DataForSEO review.",
+      "checkedRoutes": [
+        "/reviews/dataforseo/",
+        "/guides/best-serp-apis/",
+        "/guides/serp-api-pricing/",
+        "/guides/reproducible-serp-snapshot/"
+      ]
+    }
   },
   {
-    "slug": "backlink-api-target-scope",
-    "title": "Backlink API Target Scope: Domain, Subdomain or Exact URL?",
-    "description": "Define backlink target scope and inclusion rules before comparing domain, subdomain and page metrics.",
-    "html": "<p>A backlink count is meaningful only when the target and counting rules are known. Comparing the links to a whole website with links to a single page can produce large differences without any disagreement between data providers.</p><h2>Define the target before the request</h2><p>DataForSEO documents backlink data for domains, subdomains and webpages in its <a href=\"https://docs.dataforseo.com/v3/backlinks/overview/\" rel=\"noopener\">Backlinks API overview</a>. The <a href=\"https://docs.dataforseo.com/v3/backlinks/bulk_pages_summary/live/\" rel=\"noopener\">bulk pages summary reference</a> distinguishes a domain or subdomain input from an absolute page URL and documents an include-subdomains option. Check the chosen endpoint instead of assuming its defaults match another API.</p><h2>Make the scope explicit</h2><p>Suppose a synthetic site has a shop subdomain and a blog subdomain. A site-wide count that includes both cannot be compared directly with an exact URL count for one blog post. Store target string, scope type, subdomain inclusion, status filters, snapshot time and provider. Do not sum overlapping scope totals.</p><h2>Acceptance checks for a comparison</h2><ol><li>Fix the exact target and inclusion rules.</li><li>Record whether the metric counts links, referring pages or referring domains.</li><li>Align status filters and collection dates where possible.</li><li>Retain provider estimates separately; investigate disagreements rather than averaging them.</li></ol><p>We have not executed a new backlink API test for this guide. For interpretation of cross-provider differences, read our <a href=\"/guides/backlink-count-disagreement/\">backlink count disagreement guide</a> and <a href=\"/guides/best-backlink-apis/\">backlink API shortlist</a>.</p>",
+    "slug": "search-volume-api",
+    "title": "Search Volume API: Retrieve and Validate Keyword Demand Estimates",
+    "description": "Use a search volume API to collect keyword estimates, preserve missing values, interpret grouped variants and compute usable coverage.",
+    "html": "<p>A search volume API returns estimated demand for keyword inputs in a specified market. Use it to compare research candidates, not to predict exact visits or revenue. Estimates may be absent or combined for close variants.</p><h2>Choose a documented endpoint</h2><p>DataForSEO's <a href=\"https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/\" rel=\"noopener\">Google Ads Search Volume Live reference</a> documents batch keyword requests and returned monthly search estimates, paid-search competition and cost-per-click. Its documentation explains that Google Ads can combine values for similar keywords. Paid-search competition is not organic ranking difficulty.</p><h2>Example request body</h2><p>This example illustrates the configuration; it has not been submitted as a new live request. Confirm account access, accepted inputs and current charges first.</p><pre><code>POST /v3/keywords_data/google_ads/search_volume/live\n[\n  {\n    \"keywords\": [\"example keyword\", \"example phrase\"],\n    \"location_code\": 2840,\n    \"language_code\": \"en\"\n  }\n]</code></pre><h2>Preserve estimates and their limits</h2><p>Store the original input, returned keyword, market, language, retrieval date, volume estimate, monthly history, CPC, paid competition and task status. Retain missing estimates as null, distinguish them from a reported zero, and avoid adding close variants without checking whether their volumes overlap. A failed task is separate from a valid row with missing data.</p><h2>Observed coverage and cost</h2><p>Our December 2 live editorial workload requested 107 US English keywords and returned 107 rows, of which 71 had numeric estimates and 36 had null values. The reported $0.09 charge corresponds to about $0.00127 per numeric estimate. That is a dated sample, not a general price or accuracy claim.</p><h2>Acceptance checks</h2><p>Confirm the market and input mapping, compare numeric coverage to the expected number of inputs, document the billing unit, and retain raw monthly estimates. Use <a href=\"/guides/keyword-api-missing-data/\">missing-data rules</a> for absent values and the <a href=\"/guides/keyword-seasonality-monthly-series/\">seasonality guide</a> for time-series interpretation. For choosing among vendors, consult the <a href=\"/guides/best-keyword-research-apis/\">keyword research API shortlist</a>.</p>",
     "provider": "DataForSEO",
     "affiliateUrl": "https://try.dataforseo.com/3zzt96c0svoj",
     "publishAt": "2026-12-25T01:00:00Z",
-    "publishedAt": null
+    "publishedAt": null,
+    "keywordApproval": {
+      "keyword": "search volume api",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null,
+      "evidenceDate": "2026-12-02",
+      "market": "US",
+      "language": "en",
+      "intent": "informational",
+      "intentSource": "editorial assessment",
+      "commercial": "DataForSEO affiliate referral for developers integrating keyword-volume data; no revenue forecast.",
+      "overlapStatus": "reviewed_distinct_intent",
+      "overlapReason": "Endpoint-specific implementation and interpretation of search demand, not the existing general API shortlist, missing-data taxonomy, seasonality or provider review.",
+      "checkedRoutes": [
+        "/guides/best-keyword-research-apis/",
+        "/guides/keyword-api-missing-data/",
+        "/guides/keyword-seasonality-monthly-series/",
+        "/reviews/dataforseo/"
+      ]
+    }
   }
 ]

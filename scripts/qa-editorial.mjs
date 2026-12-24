@@ -1,3 +1,4 @@
+import './qa-keyword-approval.mjs';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 const entries = JSON.parse(await readFile('src/data/editorial-release.json', 'utf8'));

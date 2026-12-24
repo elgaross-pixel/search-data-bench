@@ -1,3 +1,4 @@
+import './qa-keyword-approval.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 const file = new URL('../src/data/editorial-release.json', import.meta.url);
 const entries = JSON.parse(await readFile(file, 'utf8'));

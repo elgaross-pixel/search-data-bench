@@ -1,0 +1,759 @@
+{
+  "source": "DataForSEO exact keyword snapshot",
+  "date": "2026-12-02",
+  "market": "US",
+  "language": "en",
+  "sourceBlob": "dc2551fabbfc79d5f256abd9d4c1d5b037bdc853",
+  "sourcePath": "elgaross-pixel/athena-analytics:reports/dataforseo/keyword-bank/editorial-ledger-2026-12-02.json",
+  "keywords": [
+    {
+      "keyword": "serp api",
+      "volume": 14800,
+      "cpc": 8.73,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme.io",
+      "volume": 8100,
+      "cpc": 3.51,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking",
+      "volume": 5400,
+      "cpc": 1.48,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracking software",
+      "volume": 4400,
+      "cpc": 14.04,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword research tools",
+      "volume": 3600,
+      "cpc": 16.05,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "sales funnel builder",
+      "volume": 3600,
+      "cpc": 30.91,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "online course platform",
+      "volume": 2400,
+      "cpc": 40.68,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracking",
+      "volume": 1600,
+      "cpc": 26.57,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo audit tool",
+      "volume": 1600,
+      "cpc": 28,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools",
+      "volume": 1300,
+      "cpc": 5.9,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "kwfinder",
+      "volume": 720,
+      "cpc": 5.26,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "ai search visibility",
+      "volume": 480,
+      "cpc": 42.02,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "guideflow",
+      "volume": 480,
+      "cpc": 9.16,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword cannibalization",
+      "volume": 390,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "ai visibility tracking",
+      "volume": 320,
+      "cpc": 39.28,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "dataforseo api",
+      "volume": 320,
+      "cpc": 10.8,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking review",
+      "volume": 320,
+      "cpc": 8.82,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "backlink analysis",
+      "volume": 260,
+      "cpc": 26.48,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo audit checklist",
+      "volume": 260,
+      "cpc": 10.89,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "clickfunnels alternatives",
+      "volume": 210,
+      "cpc": 31.93,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive demo software",
+      "volume": 170,
+      "cpc": 36.01,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "product demo video",
+      "volume": 140,
+      "cpc": 26.22,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking api",
+      "volume": 140,
+      "cpc": 11.05,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "backlink api",
+      "volume": 110,
+      "cpc": 21.17,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "low competition keywords",
+      "volume": 110,
+      "cpc": 3.94,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "product demo script",
+      "volume": 110,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp position",
+      "volume": 110,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp scraping api",
+      "volume": 110,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io free plan",
+      "volume": 110,
+      "cpc": 4.99,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword gap analysis",
+      "volume": 90,
+      "cpc": 23.21,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools review",
+      "volume": 90,
+      "cpc": 19.99,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "sales demo software",
+      "volume": 90,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo data api",
+      "volume": 90,
+      "cpc": 39.15,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "dataforseo serp api",
+      "volume": 50,
+      "cpc": 27.18,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword research api",
+      "volume": 50,
+      "cpc": 24.17,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracking api",
+      "volume": 50,
+      "cpc": 4.86,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive product demo",
+      "volume": 40,
+      "cpc": 45.78,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "is systeme io legit",
+      "volume": 40,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo benchmarking tools",
+      "volume": 40,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serpwatcher",
+      "volume": 40,
+      "cpc": 11.6,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "email welcome sequence",
+      "volume": 30,
+      "cpc": 13.44,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword data api",
+      "volume": 30,
+      "cpc": 34.01,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword search volume api",
+      "volume": 30,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword seasonality",
+      "volume": 30,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "llm mentions",
+      "volume": 30,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking website audit",
+      "volume": 30,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "competitor keyword gap analysis",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "google search console average position",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "linkminer",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "low difficulty keywords",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking api documentation",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "search volume api",
+      "volume": 20,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io alternatives",
+      "volume": 20,
+      "cpc": 3.65,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "api retry logic",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "dataforseo api pricing",
+      "volume": 10,
+      "cpc": 13.05,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "dataforseo vs serpapi",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "demo analytics",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "guideflow pricing",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive product demo examples",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "kwfinder keyword difficulty",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools backlink checker",
+      "volume": 10,
+      "cpc": 8.13,
+      "adsCompetition": "MEDIUM",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools keyword research",
+      "volume": 10,
+      "cpc": 4.61,
+      "adsCompetition": "HIGH",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools vs se ranking",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking data api",
+      "volume": 10,
+      "cpc": 6.84,
+      "adsCompetition": "HIGH",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp parser",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp snapshot",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serpapi vs dataforseo",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io email automation",
+      "volume": 10,
+      "cpc": 1.66,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io migration",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io tags",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "wrong page ranking for keyword",
+      "volume": 10,
+      "cpc": null,
+      "adsCompetition": "LOW",
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "ai mentions vs citations",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "backlink count difference",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "backlink data accuracy",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "best app to sell courses",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "best keyword data api",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "best seo data api",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "clickable product demo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "guideflow alternatives",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "guideflow free plan",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "help center interactive demo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "how to create interactive product demo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive demo analytics",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive demo security",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "interactive demo vs video demo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword search volume zero",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "keyword trends by month",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "mangools rank tracker",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "organic rank vs absolute rank",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "product demo storyboard template",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracker landing page",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracker vs google search console",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "rank tracking coverage",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "ranktracker vs dataforseo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "sales demo email",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking api python",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking data accuracy",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking keyword gap",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "se ranking project api",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo api comparison",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo data accuracy",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "seo data api providers",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp api retries",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "serp scraping python",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io email not sending",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "systeme io email sequence",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    },
+    {
+      "keyword": "url normalization seo",
+      "volume": null,
+      "cpc": null,
+      "adsCompetition": null,
+      "organicDifficulty": null
+    }
+  ]
+}
