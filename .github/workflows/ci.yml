@@ -33,3 +33,13 @@ jobs:
       - run: npm run qa:production
       - run: node scripts/qa-editorial.mjs
       - run: npm run journal:check
+      - name: Preview-build all queued articles without publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'git restore -- src/data/editorial-release.json' EXIT
+          node --input-type=module -e 'import fs from "node:fs"; const p="src/data/editorial-release.json"; const rows=JSON.parse(fs.readFileSync(p,"utf8")); for(const row of rows) if(!row.publishedAt) row.publishedAt=row.publishAt; fs.writeFileSync(p,JSON.stringify(rows,null,2)+"\n");'
+          npm run build
+          npm run qa
+          npm run qa:production
+          node scripts/qa-editorial.mjs
