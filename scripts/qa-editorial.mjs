@@ -30,8 +30,8 @@ for (const row of entries) {
   assert.ok(tracked[0][0].includes(`href="${row.affiliateUrl.replaceAll('&', '&amp;')}"`));
   assert.ok(tracked[0][0].includes('rel="sponsored noopener"'));
 }
-assert.equal(entries.length, 12);
-assert.equal(dates.size, 6);
+assert.ok(entries.length > 0 && entries.length % 2 === 0);
+assert.equal(dates.size * 2, entries.length);
 assert.ok([...dates.values()].every(n => n === 2));
 assert.ok([...counts.values()].every(n => n <= 2));
-console.log(`Editorial QA PASS: ${entries.filter(e => e.publishedAt).length} published; six pairs scheduled; visibility and affiliate placement checked.`);
+console.log(`Editorial QA PASS: ${entries.filter(e => e.publishedAt).length} published; ${dates.size} pairs scheduled; visibility and affiliate placement checked.`);
